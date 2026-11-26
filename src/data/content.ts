@@ -12,7 +12,7 @@ export const experiences = [
   {
     title: "creative technologist, xorxor",
     year: "‘21-‘23",
-    links: "https://xorxor.hu"
+    links: "https://www.gasparhajdu.hu/xorxor.html"
   },
   {
     title: "tech & research intern, ericsson",
@@ -91,7 +91,7 @@ export const projects = [
   {
     title: "vodafone lobby ＊ xorxor",
     year: "2023",
-    links: "https://xorxor.hu/projects/vodafone-dataviz.html",
+    links: "https://www.gasparhajdu.hu/xorxor/vodafone-dataviz.html",
     img: "./img/vodafone.webp"
   },
   {
@@ -103,7 +103,7 @@ export const projects = [
   {
     title: "skanzen transylvania ＊ xorxor",
     year: "2022",
-    links: "https://xorxor.hu/projects/Skanzen.html",
+    links: "https://www.gasparhajdu.hu/xorxor/skanzen.html",
     img: "./img/skanzen.webp"
   },
   {
