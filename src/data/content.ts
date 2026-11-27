@@ -1,6 +1,6 @@
 export const experiences = [
   {
-    title: "design engineer, studio nand",
+    title: "design technologist, studio nand",
     year: "‘24-‘25",
     links: "https://nand.io"
   },
