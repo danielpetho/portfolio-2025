@@ -10,6 +10,7 @@ import {
   ROW_DELAY,
 } from "@/lib/utils";
 import { SuperHoverAnchor } from "@/components/super-hover-ui";
+import ImagePrefetch from "@/components/image-prefetch";
 
 const EXPERIENCE_ROW_CLASS =
   "group justify-between border-b-2 border-b-transparent pb-0.5 md:pb-0.5 lg:pb-1 cursor-pointer md:data-[super-hover-active]:border-foreground md:data-[super-hover-active]:cursor-pointer";
@@ -17,6 +18,7 @@ const EXPERIENCE_ROW_CLASS =
 export default function Home() {
   return (
     <main className="min-h-screen bg-[#fefefe] text-black pl-4 lr-0 pt-10 pb-10 sm:px-4 sm:pt-10 sm:pb-10 md:pt-10 md:pb-10 lg:pt-12 lg:pb-12 md:p-10 lg:p-12 font-normal text-[4.9vw] sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl leading-tight sm:leading-tight">
+      <ImagePrefetch />
       <div>
         <div className="relative max-w-screen-2xl mx-auto flex flex-col gap-16 sm:gap-18 md:gap-20 lg:gap-28">
           {/* Header - Row 1 */}

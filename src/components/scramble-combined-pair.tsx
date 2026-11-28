@@ -62,6 +62,7 @@ const ScrambleCombinedPair = forwardRef<
       <div
         ref={rowSuperHoverRef}
         data-super-hover
+        data-prefetch-img={showImage && img ? img : undefined}
         className={containerClassName}
       >
         {bothComplete ? (
@@ -89,7 +90,6 @@ const ScrambleCombinedPair = forwardRef<
                   src={img}
                   alt={imgAlt ?? ""}
                   className="absolute right-0 top-0 h-full w-full object-cover"
-                  decoding="async"
                 />
               </div>
             ) : null}
